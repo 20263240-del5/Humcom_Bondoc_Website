@@ -2104,3 +2104,164 @@ main { min-height: calc(100vh - 96px); }
         font-size: 16px;
     }
 }
+
+
+/* FASHION DATA VISUALIZATION */
+
+.textile-data {
+    background: #f5f2ed;
+    color: #38332e;
+}
+
+.data-intro,
+.chart-container,
+.data-table-wrapper,
+.data-takeaway {
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+.data-intro p,
+.data-takeaway p {
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.chart-container {
+    padding: 35px;
+    background: #fff;
+    border: 1px solid #d6cdc2;
+}
+
+.chart-container h3,
+.data-intro h3,
+.data-table-wrapper h3,
+.data-takeaway h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.chart-unit {
+    font-size: 13px;
+    color: #6c6258;
+    margin-bottom: 30px;
+}
+
+.bar-chart {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.chart-row {
+    display: grid;
+    grid-template-columns: 150px 1fr 55px;
+    align-items: center;
+    gap: 12px;
+}
+
+.chart-label {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.bar-track {
+    height: 22px;
+    background: #e9e4dc;
+    overflow: hidden;
+}
+
+.bar {
+    height: 100%;
+    background: #80664f;
+}
+
+.clothing-bar {
+    width: 100%;
+}
+
+.household-bar {
+    width: 87.5%;
+}
+
+.footwear-bar {
+    width: 50%;
+}
+
+.chart-row strong {
+    font-size: 14px;
+}
+
+.chart-axis {
+    display: flex;
+    justify-content: space-between;
+    margin-left: 162px;
+    padding-top: 12px;
+    border-top: 1px solid #bdb2a5;
+    font-size: 12px;
+    color: #6c6258;
+}
+
+.chart-source {
+    margin-top: 28px;
+    font-size: 12px;
+    line-height: 1.8;
+    color: #62584e;
+}
+
+.chart-source a {
+    color: #604a38;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+}
+
+.data-table th,
+.data-table td {
+    border: 1px solid #c9beb2;
+    padding: 15px;
+    text-align: left;
+}
+
+.data-table thead th {
+    background: #292521;
+    color: #fff;
+}
+
+.data-takeaway {
+    padding: 30px;
+    background: #e9e4dc;
+}
+
+@media (max-width: 600px) {
+    .chart-container {
+        padding: 20px;
+    }
+
+    .chart-row {
+        grid-template-columns: 105px 1fr 45px;
+        gap: 8px;
+    }
+
+    .chart-label,
+    .chart-row strong {
+        font-size: 12px;
+    }
+
+    .chart-axis {
+        margin-left: 113px;
+        font-size: 10px;
+    }
+
+    .data-table th,
+    .data-table td {
+        padding: 10px;
+        font-size: 13px;
+    }
+}
