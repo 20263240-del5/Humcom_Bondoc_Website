@@ -2190,3 +2190,146 @@ main {
         padding: 18px;
     }
 }
+
+/* CONTACT FORM AND FAQ */
+.contact-information,
+.contact-form-wrapper {
+    max-width: 850px;
+    margin: 35px auto;
+}
+
+.contact-info-card,
+.contact-form-wrapper {
+    padding: 30px;
+    background: #ffffff;
+    border: 1px solid #d8cec3;
+}
+
+.contact-info-card h2,
+.form-heading h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.contact-info-card p {
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+.contact-info-card a {
+    color: #6f263d;
+    text-decoration: underline;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.form-group label,
+.form-group legend {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.form-group input:not([type="radio"]):not([type="checkbox"]),
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #c9beb2;
+    background: #f5f2ed;
+    color: #171717;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: 2px solid #6f263d;
+    outline-offset: 2px;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.form-group fieldset {
+    border: 1px solid #d8cec3;
+    padding: 18px;
+}
+
+.radio-option,
+.checkbox-option {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 10px;
+    font-weight: 400 !important;
+    line-height: 1.6;
+}
+
+.radio-option input,
+.checkbox-option input {
+    margin-top: 4px;
+    accent-color: #6f263d;
+}
+
+.form-group small {
+    color: #77716b;
+    font-size: 12px;
+}
+
+.form-note {
+    display: none;
+    padding: 15px;
+    background: #f5f2ed;
+    border-left: 4px solid #6f263d;
+    line-height: 1.7;
+}
+
+.form-note.show {
+    display: block;
+}
+
+.faq-list {
+    max-width: 850px;
+    margin: 35px auto;
+}
+
+.faq-item {
+    margin-bottom: 15px;
+    padding: 20px 22px;
+    background: #ffffff;
+    border: 1px solid #d8cec3;
+}
+
+.faq-item summary {
+    cursor: pointer;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+.faq-item p {
+    margin-top: 15px;
+    line-height: 1.8;
+    color: #514940;
+}
+
+@media (max-width: 600px) {
+    .contact-info-card,
+    .contact-form-wrapper {
+        padding: 20px;
+    }
+}
+
