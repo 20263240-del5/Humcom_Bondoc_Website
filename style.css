@@ -1763,3 +1763,99 @@ main { min-height: calc(100vh - 96px); }
         height: 250px;
     }
 }
+
+
+/* OUTFIT INSPIRATION PAGE */
+
+.outfit-item {
+    position: relative;
+    overflow: hidden;
+    min-height: 420px;
+}
+
+.outfit-item img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 420px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.outfit-item:hover img {
+    transform: scale(1.04);
+}
+
+.outfit-caption {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 35px 22px 22px;
+    color: #fff;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.85));
+}
+
+.outfit-caption span {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.outfit-caption p {
+    margin-top: 10px;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.outfit-guide {
+    background: #e9e4dc;
+}
+
+.outfit-guide-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.outfit-guide-card {
+    padding: 30px;
+    background: #f5f2ed;
+    border: 1px solid #c9beb2;
+}
+
+.outfit-guide-card .number {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 35px;
+    color: #80664f;
+}
+
+.outfit-guide-card h3 {
+    margin: 15px 0;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+}
+
+.outfit-guide-card p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #38332e;
+}
+
+.outfit-message {
+    background: #f5f2ed;
+}
+
+@media (max-width: 768px) {
+    .outfit-guide-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .outfit-item,
+    .outfit-item img {
+        min-height: 350px;
+    }
+}
+
