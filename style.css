@@ -2356,3 +2356,40 @@ main {
     color: #ffffff;
 }
 
+/* FIX: CONTACT FORM RADIO BUTTON ALIGNMENT */
+
+#contactForm fieldset {
+    display: block !important;
+    width: 100%;
+    padding: 20px !important;
+    margin: 25px 0;
+    border: 1px solid #c8c2bb;
+    box-sizing: border-box;
+}
+
+#contactForm fieldset legend {
+    padding: 0 5px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+#contactForm fieldset label {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: flex-start !important;
+    align-items: center !important;
+    gap: 12px;
+    width: 100%;
+    margin: 12px 0;
+    text-align: left !important;
+}
+
+#contactForm fieldset input[type="radio"] {
+    width: 18px !important;
+    height: 18px;
+    margin: 0 !important;
+    flex: 0 0 18px;
+    accent-color: #6f263d;
+}
+
+
