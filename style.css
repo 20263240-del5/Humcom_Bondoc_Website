@@ -2333,3 +2333,26 @@ main {
     }
 }
 
+/* FIX: STYLE INSPIRATION TEXT VISIBILITY */
+
+.video-section h1,
+.video-section h2,
+.video-section h3,
+.video-section p {
+    color: #ffffff !important;
+}
+
+.video-section h1,
+.video-section h2 {
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+.video-section p {
+    text-shadow: 0 1px 5px rgba(0, 0, 0, 0.8);
+    opacity: 1;
+}
+
+.video-section {
+    color: #ffffff;
+}
+
