@@ -1933,3 +1933,133 @@ main {
         transform: none;
     }
 }
+
+
+/* =========================================
+   FINAL TRENDS PAGE FIX
+========================================= */
+
+.trends-section {
+    width: 100%;
+    padding: 80px 7%;
+    background: var(--sand);
+}
+
+.trends-section .section-heading {
+    width: 100%;
+    max-width: 950px;
+    margin: 0 auto 50px;
+    text-align: center;
+}
+
+.trends-section .section-heading h1 {
+    margin-bottom: 18px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(38px, 5vw, 58px);
+    font-weight: 500;
+    line-height: 1.15;
+    letter-spacing: 2px;
+}
+
+.trends-section .section-heading h1 span {
+    color: var(--brown);
+    font-style: italic;
+}
+
+.trend-grid {
+    display: grid;
+    width: 100%;
+    max-width: 1250px;
+    margin: 0 auto;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 25px;
+}
+
+.trend-card {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-width: 0;
+    height: 100%;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    background: var(--cream);
+}
+
+.trend-card img {
+    display: block;
+    width: 100%;
+    height: 340px;
+    min-height: 0;
+    flex-shrink: 0;
+    object-fit: cover;
+    object-position: center;
+}
+
+.trend-content {
+    flex: 1;
+    padding: 26px;
+}
+
+.trend-card .eyebrow {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.trend-card h2 {
+    margin: 10px 0 15px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 34px;
+    font-weight: 500;
+    line-height: 1.2;
+    color: var(--ink);
+}
+
+.trend-card p:not(.eyebrow) {
+    margin-bottom: 14px;
+    color: var(--muted);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.trend-comparison {
+    width: 100%;
+    background: var(--cream);
+}
+
+.trend-comparison .data-table-wrapper {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* TABLET */
+@media (max-width: 1000px) {
+    .trend-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .trends-section {
+        padding: 60px 6%;
+    }
+
+    .trend-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .trend-card img {
+        height: 300px;
+    }
+
+    .trend-content {
+        padding: 22px;
+    }
+}
