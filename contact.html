@@ -4,368 +4,335 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Contact Maison Z, share your fashion interests, and find answers to frequently asked questions.">
-
-    <title>Contact | Maison Z</title>
+    <meta name="description" content="Contact Maison Z. for fashion questions, feedback, and inquiries.">
+    <title>Contact | Maison Z.</title>
 
     <link rel="stylesheet" href="style.css">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-    <a class="skip-link" href="#main">Skip to content</a>
-
-    <!-- HEADER -->
-    <header class="header">
-
-        <a href="index.html" class="logo">MAISON Z.</a>
-
-        <button class="menu-toggle"
-                id="menuToggle"
-                aria-label="Toggle navigation"
-                aria-expanded="false"
-                aria-controls="navbar">
-            ☰
-        </button>
-
-        <nav class="navbar" id="navbar" aria-label="Main navigation">
-            <a href="index.html">Home</a>
-            <a href="about.html">About</a>
-            <a href="trends.html">Trends</a>
-            <a href="style.html">Style</a>
-            <a href="outfits.html">Outfit Inspiration</a>
-            <a href="editorial.html">Editorial</a>
-            <a href="contact.html" class="active" aria-current="page">Contact</a>
-            <a href="contact.html#faq">Help / FAQ</a>
-        </nav>
-
-    </header>
-
-    <main id="main">
-
-        <!-- CONTACT INTRODUCTION -->
-        <section class="section contact-section page-section" id="contact">
-
-            <div class="section-heading reveal">
-                <p class="eyebrow">GET IN TOUCH</p>
-
-                <h1>LET'S <span>CONNECT</span></h1>
-
-                <p>
-                    Have a question, suggestion, or fashion topic you'd
-                    like to share? Maison Z welcomes your thoughts.
-                    Complete the form below to leave a message.
-                </p>
-            </div>
-
-            <div class="contact-content reveal">
-
-                <!-- CONTACT DETAILS -->
-                <div class="contact-details">
-
-                    <div>
-                        <p class="eyebrow">OUR PURPOSE</p>
-
-                        <p>
-                            A fashion-inspired student website dedicated
-                            to creativity, personal style, and self-expression.
-                        </p>
-                    </div>
-
-                    <div>
-                        <p class="eyebrow">WHAT YOU CAN SHARE</p>
-
-                        <p>
-                            Fashion suggestions, website feedback,
-                            styling questions, and ideas for future content.
-                        </p>
-                    </div>
-
-                    <div>
-                        <p class="eyebrow">CONTACT INFORMATION</p>
-
-                        <p>
-                            For questions and website-related concerns,
-                            you may contact the website creator through:
-                        </p>
-
-                        <p>
-                            Email:
-                            <a href="mailto:2026320@s.ubaguio.edu">
-                                2026320@s.ubaguio.edu
-                            </a>
-                        </p>
-                    </div>
-
-                    <div>
-                        <p class="eyebrow">MAISON Z.</p>
-
-                        <p>Her Name. Her Vision. Her Legacy.</p>
-                    </div>
-
-                </div>
-
-                <!-- CONTACT FORM -->
-                <form id="contactForm" class="contact-form">
-
-                    <div class="form-field">
-                        <label for="name">Your Name</label>
-
-                        <input
-                            type="text"
-                            id="name"
-                            name="name"
-                            placeholder="Enter your name"
-                            autocomplete="name"
-                            minlength="2"
-                            maxlength="50"
-                            required>
-
-                        <small>Please enter at least 2 characters.</small>
-                    </div>
-
-                    <div class="form-field">
-                        <label for="email">Your Email</label>
-
-                        <input
-                            type="email"
-                            id="email"
-                            name="email"
-                            placeholder="example@email.com"
-                            autocomplete="email"
-                            required>
-
-                        <small>Enter a valid email address.</small>
-                    </div>
-
-                    <div class="form-field">
-                        <label for="topic">What would you like to discuss?</label>
-
-                        <select id="topic" name="topic" required>
-                            <option value="">Select a topic</option>
-                            <option value="Fashion Question">Fashion Question</option>
-                            <option value="Website Feedback">Website Feedback</option>
-                            <option value="Content Suggestion">Content Suggestion</option>
-                            <option value="Other">Other</option>
-                        </select>
-                    </div>
-
-                    <fieldset class="form-field">
-                        <legend>How did you discover Maison Z.?</legend>
-
-                        <label>
-                            <input
-                                type="radio"
-                                name="discovery"
-                                value="Social Media"
-                                required>
-                            Social Media
-                        </label>
-
-                        <label>
-                            <input
-                                type="radio"
-                                name="discovery"
-                                value="Friends">
-                            Friends
-                        </label>
-
-                        <label>
-                            <input
-                                type="radio"
-                                name="discovery"
-                                value="Search Engine">
-                            Search Engine
-                        </label>
-
-                        <label>
-                            <input
-                                type="radio"
-                                name="discovery"
-                                value="Other">
-                            Other
-                        </label>
-                    </fieldset>
-
-                    <div class="form-field">
-                        <label for="message">Your Message</label>
-
-                        <textarea
-                            id="message"
-                            name="message"
-                            rows="6"
-                            minlength="10"
-                            maxlength="500"
-                            placeholder="Write your message here..."
-                            required></textarea>
-
-                        <small>Your message should be 10–500 characters.</small>
-                    </div>
-
-                    <div class="form-field checkbox-field">
-                        <label for="consent">
-                            <input
-                                type="checkbox"
-                                id="consent"
-                                name="consent"
-                                required>
-
-                            I understand that this is a demonstration
-                            form and my message will not be sent or stored.
-                        </label>
-                    </div>
-
-                    <p id="formNote" class="form-note" role="status" aria-live="polite">
-                        Please complete all required fields before submitting.
-                    </p>
-
-                    <button type="submit" class="btn">
-                        SUBMIT MESSAGE
-                    </button>
-
-                    <p class="form-disclaimer">
-                        This form is for demonstration purposes only.
-                        It does not send or store personal information.
-                    </p>
-
-                </form>
-
-            </div>
-
-        </section>
-
-        <!-- FAQ SECTION -->
-        <section class="section faq-section" id="faq">
-
-            <div class="section-heading reveal">
-                <p class="eyebrow">NEED HELP?</p>
-
-                <h2>FREQUENTLY ASKED <span>QUESTIONS</span></h2>
-
-                <p>
-                    Find quick answers to common questions about Maison Z.
-                    and its fashion-related content.
-                </p>
-            </div>
-
-            <div class="faq-container reveal">
-
-                <article class="faq-item">
-                    <h3>What is Maison Z.?</h3>
-
-                    <p>
-                        Maison Z. is a fashion-inspired website that explores
-                        trends, outfit inspiration, personal styling, and
-                        fashion-related topics. It encourages visitors to
-                        discover their own style and express themselves.
-                    </p>
-                </article>
-
-                <article class="faq-item">
-                    <h3>Do I need expensive clothes to have personal style?</h3>
-
-                    <p>
-                        No. Personal style is about creativity and confidence,
-                        not the price of your clothes. You can create outfits
-                        using pieces you already own.
-                    </p>
-                </article>
-
-                <article class="faq-item">
-                    <h3>How can I find outfit inspiration?</h3>
-
-                    <p>
-                        Visit the Outfit Inspiration and Style sections of
-                        Maison Z. to explore different looks, styling ideas,
-                        and combinations that you can adapt to your preferences.
-                    </p>
-                </article>
-
-                <article class="faq-item">
-                    <h3>Can I suggest a fashion topic?</h3>
-
-                    <p>
-                        Yes! You can use the contact form above to share
-                        suggestions, questions, or topics you would like
-                        to see featured on Maison Z.
-                    </p>
-                </article>
-
-            </div>
-
-        </section>
-
-    </main>
-
-    <!-- FOOTER -->
-    <footer class="footer">
-
-        <div class="footer-content">
-
-            <a href="index.html" class="logo">MAISON Z.</a>
+<a href="#main" class="skip-link">Skip to content</a>
+
+<header class="header">
+    <a href="index.html" class="logo">MAISON Z.</a>
+
+    <button class="menu-toggle" id="menuToggle"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        aria-controls="navbar">☰</button>
+
+    <nav class="navbar" id="navbar" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="trends.html">Trends</a>
+        <a href="style.html">Style</a>
+        <a href="outfits.html">Outfit Inspiration</a>
+        <a href="editorial.html">Editorial</a>
+        <a href="contact.html" class="active" aria-current="page">Contact</a>
+    </nav>
+</header>
+
+<main id="main">
+
+    <!-- CONTACT INTRODUCTION -->
+    <section class="section contact-section">
+
+        <div class="section-heading reveal">
+            <p class="eyebrow">WE'D LOVE TO HEAR FROM YOU</p>
+            <h1>GET IN TOUCH</h1>
 
             <p>
-                Her Name. Her Vision. Her Legacy.
+                Have a question, suggestion, or feedback about Maison Z.?
+                Send us a message through the contact form below.
             </p>
-
-            <div class="footer-links">
-                <a href="index.html">Home</a>
-                <a href="about.html">About</a>
-                <a href="trends.html">Trends</a>
-                <a href="style.html">Style</a>
-                <a href="outfits.html">Outfit Inspiration</a>
-                <a href="editorial.html">Editorial</a>
-                <a href="contact.html">Contact</a>
-                <a href="contact.html#faq">Help / FAQ</a>
-            </div>
-
-            <p>
-                Contact:
-                <a href="mailto:2026320@s.ubaguio.edu">
-                    2026320@s.ubaguio.edu
-                </a>
-            </p>
-
-            <p class="copyright">
-                © 2026 Maison Z. All Rights Reserved.
-            </p>
-
         </div>
 
-    </footer>
+        <!-- CONTACT INFORMATION -->
+        <div class="contact-information">
+            <div class="contact-info-card">
+                <h2>Contact Information</h2>
 
-    <script src="script.js"></script>
+                <p>
+                    For questions and inquiries, you may reach us through
+                    the email address below.
+                </p>
 
-    <!-- CONTACT FORM FEEDBACK -->
-    <script>
-        const contactForm = document.getElementById("contactForm");
+                <p>
+                    <strong>Email:</strong>
+                    <a href="mailto:2026320@s.ubaguio.edu">
+                        2026320@s.ubaguio.edu
+                    </a>
+                </p>
+
+                <p>
+                    <strong>Website:</strong> Maison Z. — The House of Fashion
+                </p>
+            </div>
+        </div>
+
+        <!-- CONTACT FORM -->
+        <div class="contact-form-wrapper">
+
+            <div class="form-heading">
+                <p class="eyebrow">SEND A MESSAGE</p>
+                <h2>LET'S CONNECT</h2>
+                <p>
+                    Complete the fields below. Required fields are
+                    marked with an asterisk (*).
+                </p>
+            </div>
+
+            <form id="contactForm" class="contact-form">
+
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your full name"
+                        minlength="2"
+                        maxlength="80"
+                        pattern="[A-Za-zÀ-ÿ .'-]{2,80}"
+                        title="Please enter a name using letters and common name punctuation."
+                        autocomplete="name"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="example@email.com"
+                        autocomplete="email"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="topic">Inquiry Topic *</label>
+                    <select id="topic" name="topic" required>
+                        <option value="">Select a topic</option>
+                        <option value="Fashion Trends">Fashion Trends</option>
+                        <option value="Style Guide">Style Guide</option>
+                        <option value="Outfit Inspiration">Outfit Inspiration</option>
+                        <option value="Website Feedback">Website Feedback</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <fieldset class="form-group">
+                    <legend>How did you discover Maison Z.? *</legend>
+
+                    <label class="radio-option">
+                        <input type="radio" name="discovery"
+                            value="Social Media" required>
+                        Social Media
+                    </label>
+
+                    <label class="radio-option">
+                        <input type="radio" name="discovery"
+                            value="Search Engine">
+                        Search Engine
+                    </label>
+
+                    <label class="radio-option">
+                        <input type="radio" name="discovery"
+                            value="Friend or Classmate">
+                        Friend or Classmate
+                    </label>
+
+                    <label class="radio-option">
+                        <input type="radio" name="discovery"
+                            value="Other">
+                        Other
+                    </label>
+                </fieldset>
+
+                <div class="form-group">
+                    <label for="message">Your Message *</label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="6"
+                        minlength="10"
+                        maxlength="1000"
+                        placeholder="Write your message here..."
+                        required></textarea>
+                    <small>Please write at least 10 characters.</small>
+                </div>
+
+                <div class="form-group consent-group">
+                    <label class="checkbox-option">
+                        <input
+                            type="checkbox"
+                            id="consent"
+                            name="consent"
+                            required>
+                        I understand that this is a demonstration form
+                        and that my information will not be sent or stored.
+                    </label>
+                </div>
+
+                <button type="submit" class="main-button">
+                    SUBMIT MESSAGE
+                </button>
+
+                <p id="formNote" class="form-note"
+                    role="status" aria-live="polite"></p>
+
+            </form>
+        </div>
+
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq-section" id="faq">
+
+        <div class="section-heading">
+            <p class="eyebrow">NEED SOME ANSWERS?</p>
+            <h2>FREQUENTLY ASKED QUESTIONS</h2>
+            <p>
+                Find answers to common questions about Maison Z.
+                and its fashion content.
+            </p>
+        </div>
+
+        <div class="faq-list">
+
+            <details class="faq-item">
+                <summary>What is Maison Z.?</summary>
+                <p>
+                    Maison Z. is a fashion-themed website that explores
+                    fashion trends, personal style, outfit inspiration,
+                    and editorial content.
+                </p>
+            </details>
+
+            <details class="faq-item">
+                <summary>Is Maison Z. a clothing store?</summary>
+                <p>
+                    No. Maison Z. is an educational and informational
+                    fashion website. It does not sell clothing or
+                    process purchases.
+                </p>
+            </details>
+
+            <details class="faq-item">
+                <summary>Can I use the website for fashion inspiration?</summary>
+                <p>
+                    Yes. You can explore the Trends, Style Guide,
+                    and Outfit Inspiration pages for ideas and
+                    suggestions.
+                </p>
+            </details>
+
+            <details class="faq-item">
+                <summary>How can I send feedback?</summary>
+                <p>
+                    You can use the contact form above or email
+                    2026320@s.ubaguio.edu. The form is a demonstration
+                    and does not transmit messages.
+                </p>
+            </details>
+
+        </div>
+    </section>
+
+</main>
+
+<!-- PAGE NAVIGATION -->
+<div class="pager">
+    <a class="prev" href="editorial.html">
+        <small>← PREVIOUS</small>
+        Editorial
+    </a>
+
+    <a class="next" href="index.html">
+        <small>BACK TO →</small>
+        Home
+    </a>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <h2>MAISON Z.</h2>
+
+    <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="trends.html">TRENDS</a>
+        <a href="style.html">STYLE</a>
+        <a href="outfits.html">OUTFIT INSPIRATION</a>
+        <a href="editorial.html">EDITORIAL</a>
+        <a href="contact.html">CONTACT</a>
+        <a href="#faq">HELP / FAQ</a>
+    </nav>
+
+    <p>FOUNDED ON ELEGANCE · DEFINED BY IDENTITY</p>
+    <p>© 2026 MAISON Z. ALL RIGHTS RESERVED.</p>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+
+<script>
+    // CONTACT FORM VALIDATION AND DEMONSTRATION FEEDBACK
+    const contactForm = document.getElementById("contactForm");
+
+    if (contactForm) {
         const formNote = document.getElementById("formNote");
+        const nameField = document.getElementById("name");
+        const messageField = document.getElementById("message");
 
-        if (contactForm && formNote) {
-            contactForm.addEventListener("submit", function(event) {
-                event.preventDefault();
+        contactForm.addEventListener("submit", function(event) {
+            event.preventDefault();
 
-                if (!contactForm.checkValidity()) {
-                    contactForm.reportValidity();
+            nameField.setCustomValidity(
+                nameField.value.trim().length >= 2
+                    ? ""
+                    : "Please enter your name using at least two characters."
+            );
 
-                    formNote.textContent =
-                        "Please check the required fields and try again.";
+            messageField.setCustomValidity(
+                messageField.value.trim().length >= 10
+                    ? ""
+                    : "Please enter a message with at least 10 characters."
+            );
 
-                    return;
-                }
+            if (!contactForm.checkValidity()) {
+                contactForm.reportValidity();
+                return;
+            }
 
-                formNote.textContent =
-                    "Thank you for your message! This is a demonstration form, so your information has not been sent or stored.";
+            formNote.textContent =
+                "Thank you, " + nameField.value.trim() +
+                "! Your form demonstration was completed successfully. " +
+                "No information was sent or stored.";
 
-                contactForm.reset();
-            });
-        }
-    </script>
+            formNote.classList.add("show");
+
+            contactForm.reset();
+            nameField.setCustomValidity("");
+            messageField.setCustomValidity("");
+        });
+
+        nameField.addEventListener("input", function() {
+            nameField.setCustomValidity("");
+        });
+
+        messageField.addEventListener("input", function() {
+            messageField.setCustomValidity("");
+        });
+    }
+</script>
 
 </body>
 </html>
