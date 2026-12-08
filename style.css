@@ -2754,3 +2754,124 @@ main { min-height: calc(100vh - 96px); }
         font-size: 12px;
     }
 }
+
+
+/* =====================================
+   MAISON Z - TRENDS PAGE LAYOUT FIX
+===================================== */
+
+body {
+    overflow-x: hidden;
+}
+
+.trends-section,
+.trend-comparison,
+.textile-data,
+.fashion-resources {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.trends-section {
+    padding: 80px 5%;
+}
+
+.trends-section .section-heading,
+.trend-comparison .section-heading,
+.textile-data .section-heading,
+.fashion-resources .section-heading {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.trend-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    width: 100%;
+    max-width: 1250px;
+    margin: 0 auto;
+}
+
+.trend-card {
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.trend-card img {
+    display: block;
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+}
+
+.trend-content {
+    padding: 22px;
+}
+
+.trend-comparison {
+    padding: 80px 7%;
+}
+
+.textile-data {
+    padding: 80px 7%;
+}
+
+.fashion-resources {
+    padding: 80px 7%;
+}
+
+.data-table-wrapper {
+    width: 100%;
+    max-width: 950px;
+    margin: 35px auto;
+    overflow-x: auto;
+}
+
+.chart-container {
+    width: 100%;
+    max-width: 950px;
+    margin: 35px auto;
+    box-sizing: border-box;
+}
+
+.resource-list {
+    width: 100%;
+    max-width: 850px;
+    margin: 30px auto;
+}
+
+@media (max-width: 900px) {
+    .trend-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .trend-card img {
+        height: 350px;
+    }
+}
+
+@media (max-width: 600px) {
+    .trends-section,
+    .trend-comparison,
+    .textile-data,
+    .fashion-resources {
+        padding: 50px 5%;
+    }
+
+    .trend-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .trend-card img {
+        height: 380px;
+    }
+}
