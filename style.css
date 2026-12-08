@@ -2476,4 +2476,28 @@ main {
         font-size: 13px;
     }
 }
+/* FINAL FIX — CONTACT FORM CHECKBOX AND RADIO SIZING */
 
+#contactForm input[type="checkbox"],
+#contactForm input[type="radio"] {
+    width: 18px !important;
+    height: 18px;
+    min-width: 18px;
+    flex: 0 0 18px;
+    margin: 3px 0 0;
+    accent-color: #6f263d;
+    cursor: pointer;
+}
+
+#contactForm .checkbox-option,
+#contactForm .radio-option {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    line-height: 1.6;
+}
+
+#contactForm .checkbox-option input,
+#contactForm .radio-option input {
+    flex-shrink: 0;
+}
