@@ -1,11 +1,11 @@
 
-/* ==========================================================
-   MAISON Z. — THE HOUSE OF FASHION
-   COMPLETE JAVASCRIPT
-   ========================================================== */
+// ==========================================================
+// MAISON Z. — THE HOUSE OF FASHION
+// COMPLETE JAVASCRIPT
+// ==========================================================
 
 
-/* 1. MOBILE NAVIGATION */
+// 1. MOBILE NAVIGATION
 
 const menuToggle = document.getElementById("menuToggle");
 const navbar = document.getElementById("navbar");
@@ -13,115 +13,69 @@ const navbar = document.getElementById("navbar");
 if (menuToggle && navbar) {
 
     menuToggle.addEventListener("click", function () {
-
         const isOpen = navbar.classList.toggle("show");
 
-        menuToggle.setAttribute(
-            "aria-expanded",
-            String(isOpen)
-        );
-
+        menuToggle.setAttribute("aria-expanded", String(isOpen));
         menuToggle.setAttribute(
             "aria-label",
             isOpen ? "Close navigation menu" : "Open navigation menu"
         );
     });
 
-    // Close menu after selecting a navigation link
-    navbar.querySelectorAll("a").forEach(function (link) {
-
+    // Close menu after clicking a navigation link
+    document.querySelectorAll(".navbar a").forEach(function (link) {
         link.addEventListener("click", function () {
-
             navbar.classList.remove("show");
-
-            menuToggle.setAttribute(
-                "aria-expanded",
-                "false"
-            );
-
-            menuToggle.setAttribute(
-                "aria-label",
-                "Open navigation menu"
-            );
+            menuToggle.setAttribute("aria-expanded", "false");
+            menuToggle.setAttribute("aria-label", "Open navigation menu");
         });
     });
 
-    // Close the menu when clicking outside it
+    // Close menu when clicking outside
     document.addEventListener("click", function (event) {
-
-        const clickedInsideMenu = navbar.contains(event.target);
-        const clickedToggle = menuToggle.contains(event.target);
-
-        if (!clickedInsideMenu && !clickedToggle) {
-
+        if (
+            !navbar.contains(event.target) &&
+            !menuToggle.contains(event.target)
+        ) {
             navbar.classList.remove("show");
-
-            menuToggle.setAttribute(
-                "aria-expanded",
-                "false"
-            );
-
-            menuToggle.setAttribute(
-                "aria-label",
-                "Open navigation menu"
-            );
+            menuToggle.setAttribute("aria-expanded", "false");
+            menuToggle.setAttribute("aria-label", "Open navigation menu");
         }
     });
 
-    // Close mobile navigation when returning to desktop width
+    // Close menu on larger screens
     window.addEventListener("resize", function () {
-
         if (window.innerWidth > 768) {
-
             navbar.classList.remove("show");
-
-            menuToggle.setAttribute(
-                "aria-expanded",
-                "false"
-            );
+            menuToggle.setAttribute("aria-expanded", "false");
+            menuToggle.setAttribute("aria-label", "Open navigation menu");
         }
     });
 }
 
 
-/* 2. HEADER SCROLL EFFECT + BACK TO TOP */
+// 2. HEADER SHADOW
 
 const header = document.querySelector(".header");
-const toTop = document.getElementById("toTop");
 
-function handleScroll() {
-
-    const scrollPosition = window.scrollY;
-
+window.addEventListener("scroll", function () {
     if (header) {
-        header.classList.toggle(
-            "scrolled",
-            scrollPosition > 10
-        );
+        header.classList.toggle("scrolled", window.scrollY > 10);
     }
-
-    if (toTop) {
-        toTop.classList.toggle(
-            "show",
-            scrollPosition > 500
-        );
-    }
-}
-
-window.addEventListener("scroll", handleScroll, {
-    passive: true
 });
 
-// Apply initial state
-handleScroll();
 
+// 3. BACK TO TOP BUTTON
 
-/* 3. BACK TO TOP BUTTON */
+const toTop = document.getElementById("toTop");
 
 if (toTop) {
 
-    toTop.addEventListener("click", function () {
+    window.addEventListener("scroll", function () {
+        toTop.classList.toggle("show", window.scrollY > 500);
+    });
 
+    toTop.addEventListener("click", function () {
         const reduceMotion = window.matchMedia(
             "(prefers-reduced-motion: reduce)"
         ).matches;
@@ -134,41 +88,26 @@ if (toTop) {
 }
 
 
-/* 4. SCROLL REVEAL ANIMATION */
+// 4. SCROLL REVEAL ANIMATION
 
 const revealItems = document.querySelectorAll(".reveal");
 
-const prefersReducedMotion = window.matchMedia(
-    "(prefers-reduced-motion: reduce)"
-).matches;
+if ("IntersectionObserver" in window) {
 
-if (prefersReducedMotion) {
+    const observer = new IntersectionObserver(function (entries) {
 
-    // Show all content immediately when reduced motion is preferred
-    revealItems.forEach(function (item) {
-        item.classList.add("in");
+        entries.forEach(function (entry) {
+
+            if (entry.isIntersecting) {
+                entry.target.classList.add("in");
+                observer.unobserve(entry.target);
+            }
+
+        });
+
+    }, {
+        threshold: 0.12
     });
-
-} else if ("IntersectionObserver" in window) {
-
-    const observer = new IntersectionObserver(
-        function (entries, observerInstance) {
-
-            entries.forEach(function (entry) {
-
-                if (entry.isIntersecting) {
-
-                    entry.target.classList.add("in");
-
-                    observerInstance.unobserve(entry.target);
-                }
-            });
-
-        },
-        {
-            threshold: 0.12
-        }
-    );
 
     revealItems.forEach(function (item) {
         observer.observe(item);
@@ -176,20 +115,20 @@ if (prefersReducedMotion) {
 
 } else {
 
-    // Fallback for older browsers
     revealItems.forEach(function (item) {
         item.classList.add("in");
     });
+
 }
 
 
-/* 5. CONTACT FORM VALIDATION */
+// 5. CONTACT FORM VALIDATION
 
 const contactForm = document.getElementById("contactForm");
 
 if (contactForm) {
 
-    const formNote = document.getElementById("formNote");
+    const note = document.getElementById("formNote");
     const nameField = document.getElementById("name");
     const messageField = document.getElementById("message");
 
@@ -197,54 +136,44 @@ if (contactForm) {
 
         event.preventDefault();
 
-        // Validate name without accepting spaces-only entries
+        // Validate name
         if (nameField) {
-
             nameField.setCustomValidity(
-                nameField.value.trim().length >= 2
+                nameField.value.trim()
                     ? ""
-                    : "Please enter a name with at least two characters."
+                    : "Please enter your name."
             );
         }
 
-        // Validate message without accepting spaces-only entries
+        // Validate message
         if (messageField) {
-
             messageField.setCustomValidity(
-                messageField.value.trim().length >= 10
+                messageField.value.trim()
                     ? ""
-                    : "Please enter a message with at least ten characters."
+                    : "Please enter your message."
             );
         }
 
-        // Display browser validation messages when needed
+        // Check all HTML form requirements
         if (!contactForm.checkValidity()) {
-
             contactForm.reportValidity();
-
             return;
         }
 
-        // Demonstration feedback only
-        if (formNote) {
+        // Display confirmation
+        if (note && nameField) {
 
-            const submittedName = nameField
-                ? nameField.value.trim()
-                : "Visitor";
+            note.textContent =
+                "Thank you, " +
+                nameField.value.trim() +
+                "! This is a demonstration form. Your message has not been sent or stored.";
 
-            formNote.textContent =
-                "Thank you, " + submittedName +
-                "! Your form demonstration was completed successfully. " +
-                "No information was sent or stored.";
-
-            formNote.classList.add("show");
-
-            formNote.setAttribute("role", "status");
-            formNote.setAttribute("aria-live", "polite");
+            note.classList.add("show");
+            note.setAttribute("role", "status");
+            note.setAttribute("aria-live", "polite");
         }
 
-        contactForm.reset();
-
+        // Reset custom validation messages
         if (nameField) {
             nameField.setCustomValidity("");
         }
@@ -252,34 +181,61 @@ if (contactForm) {
         if (messageField) {
             messageField.setCustomValidity("");
         }
+
+        // Reset form fields
+        contactForm.reset();
+
     });
 
-    // Clear custom validation messages while typing
+    // Clear name validation while typing
     if (nameField) {
-
         nameField.addEventListener("input", function () {
             nameField.setCustomValidity("");
         });
     }
 
+    // Clear message validation while typing
     if (messageField) {
-
         messageField.addEventListener("input", function () {
             messageField.setCustomValidity("");
         });
     }
+
 }
 
 
-/* 6. CURRENT YEAR SUPPORT */
+// 6. AUTOMATIC HELP / FAQ LINK IN EVERY FOOTER
 
-const yearElements = document.querySelectorAll("[data-current-year]");
+const footer = document.querySelector(".footer");
 
-yearElements.forEach(function (element) {
+if (footer && !footer.querySelector('a[href="contact.html#faq"]')) {
+
+    const faqLink = document.createElement("a");
+
+    faqLink.href = "contact.html#faq";
+    faqLink.textContent = "HELP / FAQ";
+    faqLink.className = "footer-faq-link";
+
+    const footerNavigation = footer.querySelector(
+        ".footer-nav, .footer-links, nav"
+    );
+
+    if (footerNavigation) {
+        footerNavigation.appendChild(faqLink);
+    } else {
+        footer.appendChild(faqLink);
+    }
+
+}
+
+
+// 7. AUTOMATIC CURRENT YEAR
+
+document.querySelectorAll("[data-current-year]").forEach(function (element) {
     element.textContent = new Date().getFullYear();
 });
 
 
-/* ==========================================================
-   END OF MAISON Z. JAVASCRIPT
-   ========================================================== */
+// ==========================================================
+// END OF MAISON Z. JAVASCRIPT
+// ==========================================================
