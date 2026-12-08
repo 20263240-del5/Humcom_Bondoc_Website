@@ -2056,3 +2056,132 @@ font-weight: 600;
         min-height: 250px;
     }
 }
+
+/* CONTACT FORM IMPROVEMENTS */
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 22px;
+}
+
+.form-field > label,
+.form-field legend {
+    font-size: 13px;
+    font-weight: 600;
+    color: #292521;
+    letter-spacing: 0.5px;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #bdb2a5;
+    background: #fff;
+    color: #292521;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    border-radius: 0;
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+    outline: 2px solid #80664f;
+    outline-offset: 2px;
+}
+
+.form-field small {
+    color: #514940;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.form-field fieldset {
+    border: 0;
+    padding: 0;
+}
+
+.form-field legend {
+    margin-bottom: 12px;
+}
+
+.choice-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 0;
+    font-size: 13px;
+    line-height: 1.6;
+    color: #38332e;
+}
+
+.choice-label input {
+    width: auto;
+    accent-color: #604a38;
+}
+
+.consent-label {
+    margin: 20px 0;
+}
+
+.form-disclaimer {
+    margin-top: 15px;
+    font-size: 12px;
+    line-height: 1.7;
+    color: #514940;
+}
+
+.form-note {
+    margin: 10px 0;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* FAQ SECTION */
+
+.faq-section {
+    background: #e9e4dc;
+}
+
+.faq-list {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.faq-item {
+    padding: 23px 5px;
+    border-bottom: 1px solid #bdb2a5;
+}
+
+.faq-item h3 {
+    margin-bottom: 10px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 24px;
+    color: #292521;
+}
+
+.faq-item p {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #38332e;
+}
+
+@media (max-width: 600px) {
+    .faq-item h3 {
+        font-size: 21px;
+    }
+
+    .faq-item p {
+        font-size: 14px;
+    }
+
+    .form-field input,
+    .form-field select,
+    .form-field textarea {
+        font-size: 16px;
+    }
+}
