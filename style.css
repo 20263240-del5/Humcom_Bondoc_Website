@@ -1625,3 +1625,118 @@ p {
         transition-duration: 0.01ms !important;
     }
 }
+
+
+/* =================================================
+   OUTFIT GALLERY — FINAL LAYOUT FIX
+   ================================================= */
+
+.outfit-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.outfit-item {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    min-width: 0;
+    min-height: 0;
+    height: 100%;
+    padding: 0;
+    overflow: hidden;
+    background: #ffffff;
+    color: #171717;
+    border: 1px solid #ded8d0;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.outfit-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.09);
+}
+
+/* Remove the old duplicate background images */
+.outfit-one,
+.outfit-two,
+.outfit-three {
+    background-image: none !important;
+}
+
+/* Display the actual image normally */
+.outfit-item img {
+    position: static;
+    inset: auto;
+    display: block;
+    width: 100%;
+    height: 380px;
+    min-height: 0;
+    flex: 0 0 380px;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.4s ease;
+}
+
+.outfit-item:hover img {
+    transform: scale(1.025);
+}
+
+/* Captions now appear BELOW the images */
+.outfit-caption {
+    position: static;
+    inset: auto;
+    z-index: auto;
+    flex: 1;
+    padding: 24px;
+    background: #ffffff;
+    color: #171717;
+}
+
+.outfit-caption span {
+    display: block;
+    margin-bottom: 12px;
+    color: #6f263d;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-shadow: none;
+}
+
+.outfit-caption p {
+    margin: 0;
+    color: #77716b;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .outfit-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .outfit-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .outfit-item img {
+        height: 350px;
+        flex-basis: 350px;
+    }
+
+    .outfit-caption {
+        padding: 22px;
+    }
+}
