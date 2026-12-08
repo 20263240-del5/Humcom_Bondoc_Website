@@ -1,49 +1,75 @@
+
 // MOBILE NAVIGATION
 const menuToggle = document.getElementById("menuToggle");
 const navbar = document.getElementById("navbar");
 
-menuToggle.addEventListener("click", function () {
-    const open = navbar.classList.toggle("show");
-    menuToggle.setAttribute("aria-expanded", open);
-});
-
-// CLOSE MENU AFTER CLICKING A LINK
-document.querySelectorAll(".navbar a").forEach(function (link) {
-    link.addEventListener("click", function () {
-        navbar.classList.remove("show");
-        menuToggle.setAttribute("aria-expanded", "false");
+if (menuToggle && navbar) {
+    menuToggle.addEventListener("click", function () {
+        const isOpen = navbar.classList.toggle("show");
+        menuToggle.setAttribute("aria-expanded", String(isOpen));
     });
-});
+
+    // CLOSE MENU AFTER CLICKING A LINK
+    document.querySelectorAll(".navbar a").forEach(function (link) {
+        link.addEventListener("click", function () {
+            navbar.classList.remove("show");
+            menuToggle.setAttribute("aria-expanded", "false");
+        });
+    });
+}
 
 // HEADER SHADOW + BACK TO TOP
 const header = document.querySelector(".header");
 const toTop = document.getElementById("toTop");
 
 window.addEventListener("scroll", function () {
-    header.classList.toggle("scrolled", window.scrollY > 10);
-    if (toTop) toTop.classList.toggle("show", window.scrollY > 500);
+    if (header) {
+        header.classList.toggle("scrolled", window.scrollY > 10);
+    }
+
+    if (toTop) {
+        toTop.classList.toggle("show", window.scrollY > 500);
+    }
 });
 
 if (toTop) {
     toTop.addEventListener("click", function () {
-        window.scrollTo({ top: 0, behavior: "smooth" });
+        const reduceMotion = window.matchMedia(
+            "(prefers-reduced-motion: reduce)"
+        ).matches;
+
+        window.scrollTo({
+            top: 0,
+            behavior: reduceMotion ? "auto" : "smooth"
+        });
     });
 }
 
 // SCROLL REVEAL
 const revealItems = document.querySelectorAll(".reveal");
+
 if ("IntersectionObserver" in window) {
-    const io = new IntersectionObserver(function (entries) {
-        entries.forEach(function (e) {
-            if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+    const observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("in");
+                observer.unobserve(entry.target);
+            }
         });
-    }, { threshold: 0.12 });
-    revealItems.forEach(function (el) { io.observe(el); });
+    }, {
+        threshold: 0.12
+    });
+
+    revealItems.forEach(function (item) {
+        observer.observe(item);
+    });
 } else {
-    revealItems.forEach(function (el) { el.classList.add("in"); });
+    revealItems.forEach(function (item) {
+        item.classList.add("in");
+    });
 }
 
-// CONTACT FORM (only on contact page)
+// CONTACT FORM (DEMO ONLY)
 const contactForm = document.getElementById("contactForm");
 
 if (contactForm) {
@@ -52,27 +78,44 @@ if (contactForm) {
     contactForm.addEventListener("submit", function (event) {
         event.preventDefault();
 
-        const name = document.getElementById("name").value.trim();
-        const email = document.getElementById("email").value.trim();
-        const message = document.getElementById("message").value.trim();
+        const name = document.getElementById("name");
+        const message = document.getElementById("message");
 
-        if (!name || !email || !message) {
-            note.textContent = "Please complete every field before sending.";
-            note.className = "form-note error show";
+        // Prevent spaces-only entries
+        name.setCustomValidity(
+            name.value.trim() ? "" : "Please enter your name."
+        );
+
+        message.setCustomValidity(
+            message.value.trim() ? "" : "Please enter your message."
+        );
+
+        if (!contactForm.checkValidity()) {
+            contactForm.reportValidity();
             return;
         }
 
-        const subject = encodeURIComponent("Message from " + name);
-        const body = encodeURIComponent(
-            "Name: " + name +
-            "\nEmail: " + email +
-            "\n\nMessage:\n" + message
-        );
+        // This demonstration form does not send or store information
+        note.textContent =
+            "Thank you, " + name.value.trim() +
+            "! This is a demonstration form. Your message has not been sent or stored.";
 
-        note.textContent = "Opening your email app. If nothing opens, write to maison_z@gmail.com directly.";
         note.className = "form-note show";
+        note.setAttribute("role", "status");
 
-        window.location.href =
-            "mailto:maison_z@gmail.com?subject=" + subject + "&body=" + body;
+        name.setCustomValidity("");
+        message.setCustomValidity("");
+    });
+
+    // Clear custom validation messages while typing
+    const nameField = document.getElementById("name");
+    const messageField = document.getElementById("message");
+
+    nameField.addEventListener("input", function () {
+        nameField.setCustomValidity("");
+    });
+
+    messageField.addEventListener("input", function () {
+        messageField.setCustomValidity("");
     });
 }
