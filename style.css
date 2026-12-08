@@ -1608,3 +1608,56 @@ font-weight: 600;
         text-align: center;
     }
 }
+
+
+/* ABOUT PAGE - BRAND VALUES */
+
+.brand-values {
+    margin-top: 100px;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.value-card {
+    padding: 35px;
+    background: rgba(245, 242, 237, 0.94);
+    border: 1px solid #c8c0b6;
+    transition: transform 0.3s ease;
+}
+
+.value-card:hover {
+    transform: translateY(-5px);
+}
+
+.value-card .number {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 35px;
+    color: #80664f;
+}
+
+.value-card h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin: 15px 0;
+}
+
+.value-card p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #38332e;
+}
+
+@media (max-width: 768px) {
+    .values-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .brand-values {
+        margin-top: 65px;
+    }
+}
