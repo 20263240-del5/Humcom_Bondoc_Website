@@ -2392,3 +2392,88 @@ main {
     accent-color: #6f263d;
 }
 
+/* =====================================================
+   MAISON Z. — FINAL STYLE AND CONTACT FIXES
+   ===================================================== */
+
+/* STYLE PAGE — HEADING VISIBILITY */
+.video-section .section-heading {
+    position: relative;
+    z-index: 2;
+    background: rgba(23, 23, 23, 0.82) !important;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    padding: 30px;
+}
+
+.video-section .section-heading h1,
+.video-section .section-heading h2,
+.video-section .section-heading h3,
+.video-section .section-heading h2 span,
+.video-section .section-heading p,
+.video-section .section-heading .eyebrow {
+    color: #ffffff !important;
+}
+
+.video-section .section-heading p {
+    line-height: 1.8;
+}
+
+/* CONTACT PAGE — RADIO BUTTON ALIGNMENT */
+#contactForm fieldset.form-group {
+    display: block !important;
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    padding: 20px !important;
+    margin: 0 0 22px;
+    border: 1px solid #d8cec3;
+}
+
+#contactForm fieldset.form-group legend {
+    display: block;
+    width: auto;
+    padding: 0 8px;
+    color: #171717;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+#contactForm fieldset.form-group label.radio-option {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: flex-start !important;
+    align-items: center !important;
+    gap: 12px;
+    width: 100%;
+    margin: 12px 0;
+    padding: 0;
+    text-align: left !important;
+    color: #38332e;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+#contactForm fieldset.form-group label.radio-option input[type="radio"] {
+    display: inline-block !important;
+    position: static !important;
+    flex: 0 0 18px;
+    width: 18px !important;
+    height: 18px !important;
+    min-width: 18px;
+    margin: 0 !important;
+    accent-color: #6f263d;
+    cursor: pointer;
+}
+
+/* MOBILE RADIO SPACING */
+@media (max-width: 600px) {
+    #contactForm fieldset.form-group {
+        padding: 16px !important;
+    }
+
+    #contactForm fieldset.form-group label.radio-option {
+        gap: 10px;
+        font-size: 13px;
+    }
+}
+
