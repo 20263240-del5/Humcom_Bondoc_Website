@@ -3,77 +3,86 @@
 
 ## Project Overview
 
-Maison Z. is a fashion and lifestyle website created as a Human-Computer Interaction final project.
+Maison Z. is a fashion-themed website created to explore fashion trends, personal style, outfit inspiration, and fashion editorials.
 
-The website introduces visitors to different fashion trends, styling tips, outfit inspirations, and fashion-related editorials. It aims to provide a simple, organized, and visually appealing browsing experience.
+The website aims to provide visitors with an organized and visually appealing platform where they can discover fashion ideas, learn about styling, and explore different expressions of personal identity through clothing.
+
+## Project Information
+
+- **Project Name:** Maison Z. — The House of Fashion
+- **Project Type:** Fashion and Lifestyle Website
+- **Course:** Human-Computer Interaction
+- **Academic Year:** 1st Semester, SY 2026–2027
+- **Technologies Used:** HTML5, CSS3, and JavaScript
 
 ## Website Pages
 
-The website contains seven interconnected pages:
+The website consists of seven interconnected pages:
 
-1. **Home** — Introduces Maison Z. and provides access to the other sections.
-2. **About** — Presents the website's background, mission, vision, and values.
-3. **Trends** — Explores different fashion trends and includes a comparison table and data visualization.
-4. **Style Guide** — Provides practical styling tips, a checklist, and a fashion video.
-5. **Outfits** — Features outfit inspirations and styling ideas.
-6. **Editorial** — Shares fashion-related articles and editorial content.
-7. **Contact** — Includes a contact form, contact information, and frequently asked questions.
+1. **Home (`index.html`)** — Introduces Maison Z. and provides navigation to the other sections.
+2. **About (`about.html`)** — Explains the concept and purpose of Maison Z.
+3. **Trends (`trends.html`)** — Presents fashion trends and related information.
+4. **Style (`style.html`)** — Provides style guidance and fashion-related content.
+5. **Outfit Inspiration (`outfits.html`)** — Features outfit ideas and styling inspiration.
+6. **Editorial (`editorial.html`)** — Shares fashion-related articles and editorial content.
+7. **Contact (`contact.html`)** — Provides contact information, a demonstration contact form, and frequently asked questions.
 
-## Technologies Used
+## Technologies
 
-- HTML5 — Website structure and content
-- CSS3 — Layout, styling, and responsive design
-- JavaScript — Navigation, interactive elements, form validation, and animations
+### HTML5
+Used to structure the website content, pages, navigation, forms, tables, and multimedia elements.
 
-## Main Features
+### CSS3
+Used to design the website layout, typography, colors, responsive behavior, and visual effects.
 
-- Seven interconnected website pages
-- Consistent navigation and visual design
+### JavaScript
+Used to provide interactive features such as mobile navigation, form validation, and other website interactions.
+
+## Design Concept
+
+Maison Z. follows a minimalist and editorial-inspired fashion aesthetic.
+
+The design uses a neutral color palette with burgundy accents to create a sophisticated and consistent visual identity.
+
+### Color Palette
+
+- Cream: `#f5f2ed`
+- White: `#ffffff`
+- Black: `#171717`
+- Dark: `#24211f`
+- Burgundy: `#6f263d`
+
+### Typography
+
+- Cormorant Garamond — Headings and editorial elements
+- Montserrat — Body text and navigation
+
+## Website Features
+
+- Seven interconnected HTML pages
+- Consistent navigation and footer design
 - Responsive layouts for different screen sizes
-- Fashion images with alternative text
-- Fashion trend comparison table
-- Data visualization with an equivalent text explanation
-- Embedded fashion video
+- Fashion-related images with alternative text
+- External links and multimedia content
+- Tables and data visualization
 - Contact form with HTML5 validation
 - Frequently Asked Questions section
-- Back-to-top button
-- Mobile navigation menu
-- Scroll reveal animations
-- External fashion references and resources
+- JavaScript-powered interactions
 
 ## How to View the Website
 
 1. Download or clone the project repository.
-2. Open the project folder.
-3. Locate `index.html`.
-4. Open `index.html` in a web browser.
-5. Use the navigation menu to explore the website.
+2. Keep all HTML, CSS, JavaScript, and image files in their correct locations.
+3. Open `index.html` in a web browser.
 
-An internet connection may be required for externally hosted fonts, embedded videos, and linked resources.
+The website can also be accessed through its published GitHub Pages link:
 
-## Project Structure
+[Maison Z. Website](https://20263240-del5.github.io/Humcom_Bondoc_Website/)
 
-- `index.html` — Home page
-- `about.html` — About page
-- `trends.html` — Fashion trends page
-- `style.html` — Style guide page
-- `outfits.html` — Outfit inspiration page
-- `editorial.html` — Editorial page
-- `contact.html` — Contact and FAQ page
-- `style.css` — Main stylesheet
-- `script.js` — JavaScript functionality
-- `media/` — Folder for local media files
-- Image files — Website photographs and visual assets
+## Project Purpose
 
-## Contact
+This website was developed as an academic project for Human-Computer Interaction. It demonstrates the application of web development fundamentals, visual design principles, accessibility considerations, and user-friendly navigation.
+
+---
 
 **Maison Z. — The House of Fashion**
-
-Email: 2026320@s.ubaguio.edu
-
-## Academic Project
-
-Created for the Human-Computer Interaction course  
-School of Information Technology  
-University of Baguio  
-1st Semester, School Year 2026–2027
