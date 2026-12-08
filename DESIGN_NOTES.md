@@ -1,115 +1,113 @@
 
 # MAISON Z. — DESIGN NOTES
 
-## 1. Design Concept
+## 1. Design Overview
 
-Maison Z. — The House of Fashion is designed as a modern fashion and lifestyle website. Its overall concept is inspired by minimalist fashion editorials, elegant magazine layouts, and contemporary fashion brands.
+Maison Z. — The House of Fashion is a fashion-inspired website designed around elegance, simplicity, and personal expression.
 
-The design aims to make the website visually appealing while keeping the content organized and easy to navigate.
+The website uses an editorial-style layout inspired by fashion magazines and modern fashion websites. Its visual direction focuses on clean layouts, readable content, carefully selected images, and consistent styling.
 
-## 2. Color Palette
+The goal is to provide visitors with a pleasant and easy-to-navigate browsing experience.
 
-The website uses a neutral and elegant color palette.
+## 2. Design Concept
 
-| Color | Purpose |
-|---|---|
-| Cream (#f5f2ed) | Main background |
-| White (#ffffff) | Content sections and cards |
-| Black (#171717) | Main text and headings |
-| Dark (#24211f) | Dark sections and footer |
-| Burgundy (#6f263d) | Accent color and highlights |
-| Brown (#8b6b55) | Secondary accent |
+The design concept is minimalist, elegant, and editorial.
 
-These colors create a consistent visual identity throughout the website.
+The website avoids unnecessary visual elements and focuses on presenting fashion content clearly. Large headings, neutral backgrounds, and burgundy accents help establish a recognizable identity throughout the pages.
 
-## 3. Typography
+## 3. Color Palette
 
-Two main fonts are used:
+The website uses the following colors:
 
-- **Cormorant Garamond** — Used for headings and titles to create an editorial and sophisticated appearance.
-- **Montserrat** — Used for body text, navigation, labels, and other interface elements for readability.
+| Color | Hex Code | Purpose |
+|---|---|---|
+| Cream | `#f5f2ed` | Main page background |
+| White | `#ffffff` | Content sections and cards |
+| Black | `#171717` | Main text and dark sections |
+| Dark | `#24211f` | Footer and contrasting elements |
+| Burgundy | `#6f263d` | Accent color and highlights |
 
-## 4. Layout and Navigation
+The neutral colors create a clean appearance, while burgundy adds character and visual emphasis.
 
-The website contains seven interconnected pages:
+## 4. Typography
+
+Two font families are used:
+
+### Cormorant Garamond
+Used for headings, titles, and selected editorial elements. It contributes to the classic fashion-magazine appearance.
+
+### Montserrat
+Used for body text, navigation, labels, and other interface elements. It supports readability and consistency.
+
+## 5. Layout and Navigation
+
+The website contains seven main pages:
 
 - Home
 - About
 - Trends
-- Style Guide
-- Outfits
+- Style
+- Outfit Inspiration
 - Editorial
 - Contact
 
-A consistent navigation system helps users move between pages. The layout uses organized sections, image cards, headings, and spacing to make information easier to understand.
+A consistent navigation bar allows visitors to move between the pages.
 
-## 5. Images and Multimedia
+The footer provides additional navigation and access to the Help / FAQ section.
 
-Fashion photographs are used to support the website's content and provide visual examples.
+The content is organized into sections and cards to make information easier to scan and understand.
 
-Images are placed in relevant sections, including fashion trends, styling guides, outfit inspiration, and editorial content.
+## 6. User Interface and Interaction
 
-Alternative text is provided for meaningful images to improve accessibility.
+The website includes interactive elements designed to improve usability:
 
-The Style Guide page also includes an embedded fashion video as a multimedia element.
-
-## 6. Interactive Features
-
-The website includes the following interactive features:
-
-- Responsive mobile navigation menu
-- Hover effects on links and cards
-- Scroll reveal animations
-- Back-to-top button
-- Contact form validation
-- Form confirmation message
+- Navigation links between pages
+- Mobile navigation menu
+- Buttons and internal page links
+- Contact form with required fields and validation
 - Frequently Asked Questions section
-- Internal and external links
+- Back-to-top navigation
+- Interactive visual elements and multimedia content
 
-These features help make the website more engaging and functional.
+These features help visitors navigate and interact with the website.
 
 ## 7. Accessibility Considerations
 
-The website applies basic accessibility practices:
+The design considers basic accessibility practices:
 
-- Semantic HTML elements are used to organize content.
-- Images include alternative text.
-- Form fields have labels.
-- Required fields and HTML5 validation help prevent incomplete submissions.
-- Navigation includes accessible labels and expanded-state information.
-- Reduced-motion preferences are considered for animations.
+- Descriptive alternative text for meaningful images
+- Labels for form controls
+- Required-field indicators
+- Semantic HTML elements
+- Keyboard focus indicators
+- Skip-to-content navigation
+- Readable typography and color contrast
+- Clear navigation labels
 
 ## 8. Responsive Design
 
-The website uses CSS media queries to adjust its layout for different screen sizes.
+The website uses CSS layout techniques and responsive styling to adapt to different screen sizes.
 
-The design considers:
+The intended testing widths are:
 
-- Mobile screens
-- Tablet screens
-- Desktop screens
+- 360px — Mobile phone
+- 768px — Tablet
+- 1366px — Desktop or laptop
 
-Navigation, images, cards, and content sections are adjusted to maintain readability and usability across devices.
+The layout should be checked at each width to ensure that navigation, images, text, forms, and other elements remain usable.
 
-## 9. User Experience Goals
+Only mark these screen sizes as tested after actually checking the website at those widths.
 
-The main goals of the website are:
+## 9. Design Decisions
 
-1. Provide clear and consistent navigation.
-2. Present fashion information in an organized way.
-3. Maintain a consistent visual identity.
-4. Make the content readable on different devices.
-5. Provide useful interactions without making the interface complicated.
+The cream, black, and burgundy palette was selected to support the fashion-editorial theme.
 
-## 10. Design Summary
+Cormorant Garamond provides an elegant heading style, while Montserrat keeps paragraphs and interface text readable.
 
-Maison Z. combines fashion-inspired visuals with a simple and organized interface. Its design focuses on consistency, readability, accessibility, responsiveness, and ease of navigation.
+Consistent navigation, spacing, and page structure help visitors understand the website and move between its sections without confusion.
 
-The goal is to provide visitors with an enjoyable browsing experience while introducing them to fashion trends, styling ideas, and editorial content.
+## 10. Conclusion
 
----
+Maison Z. combines fashion-inspired visual design with fundamental web development and user interface principles.
 
-**Project:** Maison Z. — The House of Fashion  
-**Course:** Human-Computer Interaction  
-**School:** University of Baguio  
-**Semester:** 1st Semester, SY 2026–2027
+The project demonstrates how consistency, accessibility, organization, and responsive design contribute to a more user-friendly website.
