@@ -1492,3 +1492,119 @@ background: rgba(245,242,237,0.92);
 color: #171717;
 font-weight: 600;
 }
+
+
+/* =========================================
+   MAISON Z - HOMEPAGE CONTENT ENHANCEMENTS
+========================================= */
+
+/* Hero description */
+.hero-description {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    font-size: 15px;
+    line-height: 1.9;
+    color: #f5f2ed;
+}
+
+/* Introduction section */
+.introduction {
+    background: #f5f2ed;
+}
+
+.introduction .section-heading {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.introduction .section-heading p:not(.eyebrow) {
+    font-size: 16px;
+    line-height: 1.9;
+    letter-spacing: 0;
+    margin: 15px auto;
+    color: #38332e;
+}
+
+/* Three-step guide */
+.how-to-section {
+    background: #e9e4dc;
+}
+
+.how-to-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.how-to-card {
+    padding: 35px;
+    border: 1px solid #bdb2a5;
+    background: rgba(245, 242, 237, 0.7);
+    transition: transform 0.3s, background 0.3s;
+}
+
+.how-to-card:hover {
+    transform: translateY(-5px);
+    background: #f5f2ed;
+}
+
+.how-to-card .num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 35px;
+    color: #80664f;
+}
+
+.how-to-card h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin: 15px 0;
+}
+
+.how-to-card p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #38332e;
+}
+
+.center-cta {
+    text-align: center;
+    margin-top: 45px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .how-to-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .how-to-card {
+        padding: 28px;
+    }
+}
+
+@media (max-width: 360px) {
+    .hero-content h1 {
+        font-size: 52px;
+        letter-spacing: 5px;
+    }
+
+    .hero-subtitle {
+        font-size: 18px;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-actions a {
+        width: 100%;
+        max-width: 260px;
+        text-align: center;
+    }
+}
