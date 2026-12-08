@@ -1,9 +1,10 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Maison Z - the house of fashion. Trends, style guides, lookbook and editorial for personal style.">
+    <meta name="description" content="Explore the Maison Z lookbook for outfit inspiration, timeless combinations, and everyday fashion ideas.">
     <title>Outfit Inspiration | Maison Z</title>
 
     <link rel="stylesheet" href="style.css">
@@ -11,14 +12,17 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
+
 <body>
     <a class="skip-link" href="#main">Skip to content</a>
 
-    <!-- NAVIGATION -->
     <header class="header">
         <a href="index.html" class="logo">MAISON Z.</a>
 
-        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navbar">
+        <button class="menu-toggle" id="menuToggle"
+            aria-label="Toggle navigation"
+            aria-expanded="false"
+            aria-controls="navbar">
             ☰
         </button>
 
@@ -35,38 +39,138 @@
 
     <main id="main">
 
-    <!-- OUTFIT INSPIRATION SECTION -->
-    <section class="section outfit-section page-section" id="outfits">
-        <div class="section-heading reveal">
-            <p class="eyebrow">THE ART OF DRESSING</p>
-            <h2>Z MAISON <span>LOOK BOOK</span></h2>
-            <p>Discover More Looks.</p>
-        </div>
-
-        <div class="outfit-grid">
-            <div class="outfit-item outfit-one reveal">
-                <span>THE CLASSIC LOOK</span>
+        <!-- LOOKBOOK INTRODUCTION -->
+        <section class="section outfit-section page-section" id="outfits">
+            <div class="section-heading reveal">
+                <p class="eyebrow">THE ART OF DRESSING</p>
+                <h1>THE MAISON Z <span>LOOKBOOK</span></h1>
+                <p>
+                    An outfit is more than a combination of clothes.
+                    It is a way to express your personality, creativity,
+                    and individuality. Explore these looks and use them
+                    as inspiration for your own wardrobe.
+                </p>
             </div>
 
-            <div class="outfit-item outfit-two reveal">
-                <span>EFFORTLESS ELEGANCE</span>
+            <!-- OUTFIT GALLERY -->
+            <div class="outfit-grid">
+
+                <article class="outfit-item outfit-one reveal">
+                    <img src="outfit 1.jpg"
+                         alt="Classic outfit inspiration featuring timeless clothing pieces">
+                    <div class="outfit-caption">
+                        <span>THE CLASSIC LOOK</span>
+                        <p>
+                            A timeless combination of simple silhouettes
+                            and versatile pieces. Perfect for those who
+                            appreciate a polished and understated look.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="outfit-item outfit-two reveal">
+                    <img src="outfit 2.jpg"
+                         alt="Effortless elegant outfit inspiration with coordinated pieces">
+                    <div class="outfit-caption">
+                        <span>EFFORTLESS ELEGANCE</span>
+                        <p>
+                            A balanced look that combines comfort and
+                            sophistication through thoughtful styling
+                            and subtle details.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="outfit-item outfit-three reveal">
+                    <img src="outfit 3.jpg"
+                         alt="Modern minimalist outfit inspiration with clean lines">
+                    <div class="outfit-caption">
+                        <span>MODERN MINIMALISM</span>
+                        <p>
+                            Clean lines, simple colors, and functional
+                            pieces come together to create a modern
+                            everyday outfit.
+                        </p>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- OUTFIT BUILDING GUIDE -->
+        <section class="section outfit-guide">
+            <div class="section-heading">
+                <p class="eyebrow">STYLE STARTS WITH YOU</p>
+                <h2>CREATE YOUR OWN LOOK</h2>
+                <p>
+                    You do not need a completely new wardrobe to create
+                    something interesting. Start with what you already have.
+                </p>
             </div>
 
-            <div class="outfit-item outfit-three reveal">
-                <span>MODERN MINIMALISM</span>
+            <div class="outfit-guide-grid">
+                <article class="outfit-guide-card">
+                    <span class="number">01</span>
+                    <h3>START WITH THE BASICS</h3>
+                    <p>
+                        Choose versatile clothing pieces that can be
+                        combined in different ways.
+                    </p>
+                </article>
+
+                <article class="outfit-guide-card">
+                    <span class="number">02</span>
+                    <h3>ADD YOUR PERSONALITY</h3>
+                    <p>
+                        Introduce colors, textures, patterns, or accessories
+                        that represent your preferences.
+                    </p>
+                </article>
+
+                <article class="outfit-guide-card">
+                    <span class="number">03</span>
+                    <h3>MAKE IT YOUR OWN</h3>
+                    <p>
+                        Experiment with combinations and choose an outfit
+                        that suits your comfort and occasion.
+                    </p>
+                </article>
             </div>
-        </div>
-    </section>
+
+            <div class="center-cta">
+                <a href="style.html" class="main-button">
+                    EXPLORE THE STYLE GUIDE
+                </a>
+            </div>
+        </section>
+
+        <!-- FINAL MESSAGE -->
+        <section class="section outfit-message">
+            <div class="section-heading">
+                <p class="eyebrow">A NOTE FROM MAISON Z</p>
+                <h2>THERE ARE NO FIXED RULES TO PERSONAL STYLE.</h2>
+                <p>
+                    Trends may inspire you, but your individuality makes
+                    an outfit yours. Wear what feels authentic, experiment
+                    with what you love, and let your style evolve with you.
+                </p>
+            </div>
+        </section>
+
     </main>
 
     <div class="pager">
-        <a class="prev" href="style.html"><small>← PREVIOUS</small>Style</a>
-        <a class="next" href="editorial.html"><small>NEXT →</small>Editorial</a>
+        <a class="prev" href="style.html">
+            <small>← PREVIOUS</small>Style
+        </a>
+        <a class="next" href="editorial.html">
+            <small>NEXT →</small>Editorial
+        </a>
     </div>
 
-    <!-- FOOTER -->
     <footer class="footer">
         <h2>MAISON Z.</h2>
+
         <nav class="footer-nav" aria-label="Footer navigation">
             <a href="index.html">HOME</a>
             <a href="about.html">ABOUT</a>
@@ -76,6 +180,7 @@
             <a href="editorial.html">EDITORIAL</a>
             <a href="contact.html">CONTACT</a>
         </nav>
+
         <p>FOUNDED ON ELEGANCE · DEFINED BY IDENTITY</p>
         <p>© 2026 MAISON Z. ALL RIGHTS RESERVED.</p>
     </footer>
