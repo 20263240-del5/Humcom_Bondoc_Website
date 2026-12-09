@@ -1,5 +1,11 @@
-
 # MAISON Z. — THE HOUSE OF FASHION
+
+**Student Name:** Zharina T. Bondoc  
+**Course & Section:** BSIT-NC | IDA-2  
+**Course:** Human-Computer Interaction  
+**Academic Year:** 1st Semester, SY 2026–2027
+
+---
 
 ## Project Overview
 
@@ -20,22 +26,25 @@ The website aims to provide visitors with an organized and visually appealing pl
 The website consists of seven interconnected pages:
 
 1. **Home (`index.html`)** — Introduces Maison Z. and provides navigation to the other sections.
-2. **About (`about.html`)** — Explains the concept and purpose of Maison Z.
-3. **Trends (`trends.html`)** — Presents fashion trends and related information.
-4. **Style (`style.html`)** — Provides style guidance and fashion-related content.
-5. **Outfit Inspiration (`outfits.html`)** — Features outfit ideas and styling inspiration.
-6. **Editorial (`editorial.html`)** — Shares fashion-related articles and editorial content.
-7. **Contact (`contact.html`)** — Provides contact information, a demonstration contact form, and frequently asked questions.
+2. **About (`pages/about.html`)** — Explains the concept and purpose of Maison Z.
+3. **Trends (`pages/trends.html`)** — Presents fashion trends and related information.
+4. **Style (`pages/style.html`)** — Provides style guidance and fashion-related content.
+5. **Outfit Inspiration (`pages/outfits.html`)** — Features outfit ideas and styling inspiration.
+6. **Editorial (`pages/editorial.html`)** — Shares fashion-related articles and editorial content.
+7. **Contact (`pages/contact.html`)** — Provides contact information, a demonstration contact form, and frequently asked questions.
 
 ## Technologies
 
 ### HTML5
+
 Used to structure the website content, pages, navigation, forms, tables, and multimedia elements.
 
 ### CSS3
+
 Used to design the website layout, typography, colors, responsive behavior, and visual effects.
 
 ### JavaScript
+
 Used to provide interactive features such as mobile navigation, form validation, and other website interactions.
 
 ## Design Concept
@@ -54,8 +63,8 @@ The design uses a neutral color palette with burgundy accents to create a sophis
 
 ### Typography
 
-- Cormorant Garamond — Headings and editorial elements
-- Montserrat — Body text and navigation
+- **Cormorant Garamond** — Headings and editorial elements
+- **Montserrat** — Body text and navigation
 
 ## Website Features
 
@@ -63,21 +72,62 @@ The design uses a neutral color palette with burgundy accents to create a sophis
 - Consistent navigation and footer design
 - Responsive layouts for different screen sizes
 - Fashion-related images with alternative text
-- External links and multimedia content
+- External links and multimedia elements
 - Tables and data visualization
 - Contact form with HTML5 validation
 - Frequently Asked Questions section
 - JavaScript-powered interactions
 
+## Project Folder Structure
+
+```text
+Humcom_Bondoc_Website/
+│
+├── index.html
+├── script.js
+├── README.md
+│
+├── pages/
+│   ├── about.html
+│   ├── contact.html
+│   ├── editorial.html
+│   ├── outfits.html
+│   ├── style.html
+│   └── trends.html
+│
+├── css/
+│   └── style.css
+│
+├── images/
+│   ├── about.jpg
+│   ├── contact.jpg
+│   ├── editorial.jpg
+│   ├── minimalist.jpg
+│   ├── old money.jpg
+│   ├── streetwear.jpg
+│   ├── style guide 1.jpg
+│   ├── style guide 2.jpg
+│   ├── style guide 3.jpg
+│   ├── style guide 4.jpg
+│   ├── style guide 5.jpg
+│   ├── style guide 6.jpg
+│   └── trends.jpg
+│
+├── media/
+│
+└── docs/
+    └── DESIGN_NOTES.md
+```
+
 ## How to View the Website
 
 1. Download or clone the project repository.
-2. Keep all HTML, CSS, JavaScript, and image files in their correct locations.
+2. Keep all HTML, CSS, JavaScript, image, and media files in their correct locations.
 3. Open `index.html` in a web browser.
 
 The website can also be accessed through its published GitHub Pages link:
 
-[Maison Z. Website](https://20263240-del5.github.io/Humcom_Bondoc_Website/)
+**[Visit Maison Z. — The House of Fashion](https://20263240-del5.github.io/Humcom_Bondoc_Website/)**
 
 ## Project Purpose
 
