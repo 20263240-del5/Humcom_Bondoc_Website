@@ -212,7 +212,9 @@ if (footer && !footer.querySelector('a[href="contact.html#faq"]')) {
 
     const faqLink = document.createElement("a");
 
-    faqLink.href = "contact.html#faq";
+    faqLink.href = window.location.pathname.includes("/pages/")
+    ? "contact.html#faq"
+    : "pages/contact.html#faq";
     faqLink.textContent = "HELP / FAQ";
     faqLink.className = "footer-faq-link";
 
